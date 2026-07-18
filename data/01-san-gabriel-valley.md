@@ -77,6 +77,7 @@
 - [The Hat](https://maps.apple.com/?q=1+W+Valley+Blvd+Alhambra+CA) *(Alhambra — the original)*
 - [Lucky Boy](https://maps.apple.com/?q=640+S+Arroyo+Pkwy+Pasadena+CA) *(Pasadena — retro walk-up, monster breakfast burritos)*
 - [Marston's](https://maps.apple.com/?q=151+E+Walnut+St+Pasadena+CA) *(Pasadena — Craftsman-cottage breakfast institution)*
+- [Mary's Market](https://maps.apple.com/?q=561+Woodland+Dr+Sierra+Madre+CA+91024) *(Sierra Madre — rustic canyon market & cafe hidden in the hills; breakfast burritos, sandwiches, shaded patio)*
 - [Mijares Mexican Restaurant](https://maps.apple.com/?q=145+Palmetto+Dr+Pasadena+CA) *(Pasadena)*
 - [The Oinkster](https://maps.apple.com/?q=2005+Colorado+Blvd+Los+Angeles+CA+90041) *(Eagle Rock — kept the landmark Jim's Burgers sign)*
 - [The Original Tops](https://maps.apple.com/?q=3838+E+Colorado+Blvd+Pasadena+CA) *(Pasadena — 1952 walk-up burger stand)*
