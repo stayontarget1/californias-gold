@@ -2,9 +2,9 @@
 
 *(formerly "California's Gold"; the repo/URL keeps the `californias-gold` name.)*
 
-An interactive map of vintage Americana across Southern California: programmatic
+An interactive map of vintage Americana across California: programmatic
 architecture, neon signs, motor courts, soda fountains, and old-school
-institutions worth pulling over for. Each gold dot opens its name, a short note,
+institutions worth pulling over for. Tap a dot for its name, a short note,
 and a one-tap **Apple Maps directions** link.
 
 Built from a personal Notion catalog organized by region. Live at
@@ -13,7 +13,8 @@ Built from a personal Notion catalog organized by region. Live at
 ## How it works
 
 - `data/*.md` — the catalog, one file per region (name, category, Apple Maps
-  query, and a short description per place).
+  query, and a short description per place). Researched entries include a source
+  link and a verified map pin that the geocoder preserves on rebuild.
 - `geocode.py` — parses the catalog and geocodes every place to lat/lng using
   the US Census geocoder (street addresses) with an OpenStreetMap Nominatim
   fallback (named spots like trailheads and ghost towns). Writes `places.json`.

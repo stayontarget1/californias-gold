@@ -18,6 +18,8 @@
 - [Castle Air Museum](https://maps.apple.com/?q=5050+Santa+Fe+Dr+Atwater+CA+95301) *(Atwater — big WWII/Cold War aircraft collection off Hwy 99)*
 - [Railtown 1897 State Historic Park](https://maps.apple.com/?q=10501+Reservoir+Rd+Jamestown+CA+95327) *(Jamestown — Sierra Railway roundhouse + movie-star Engine No. 3)*
 - [Oakdale Cowboy Museum](https://maps.apple.com/?q=355+E+F+St+Oakdale+CA+95361) *(Oakdale — "Cowboy Capital of the World" rodeo heritage)*
+- [Graffiti USA Classic Car Museum](https://maps.apple.com/?q=610+N+9th+St%2C+Modesto%2C+CA) *(Modesto — classic cars tell the story of the hometown cruising scene that inspired American Graffiti)* <!-- pin: 37.653792, -121.017525 -->
+  [Source](https://www.graffitiusamuseum.com/) · [Pin location](https://www.graffitiusamuseum.com/find-us/)
 ## Motels & Neon
 - [The Padre Hotel](https://maps.apple.com/?q=1702+18th+St+Bakersfield+CA+93301) *(Bakersfield — 1928 downtown landmark hotel, restored)*
 - [Groveland Hotel](https://maps.apple.com/?q=18767+Main+St+Groveland+CA+95321) *(Groveland — 1849/1914 adobe-and-Victorian Main Street hotel)*
@@ -33,13 +35,22 @@
 - [Santa Fe Basque Restaurant](https://maps.apple.com/?q=3110+N+Maroa+Ave+Fresno+CA+93704) *(Fresno — old Fresno Basque family table from the 1927 Santa Fe Hotel)*
 - [Erna's Elderberry House](https://maps.apple.com/?q=48688+Victoria+Ln+Oakhurst+CA+93644) *(Oakhurst — vine-covered Relais & Châteaux old-world fine dining at Château du Sureau)*
 - [Happy Burger Diner](https://maps.apple.com/?q=5120+State+Hwy+140+Mariposa+CA+95338) *(Mariposa — record-album-covered walls, "largest menu in the Sierra," retro diner)*
+- [Hilmar Cheese Company Visitor Center](https://maps.apple.com/?q=9001+N+Lander+Ave%2C+Hilmar%2C+CA) *(Hilmar — stop at the cheese factory for fresh squeaky curds and a bowl of the café’s cheese chowder)* <!-- pin: 37.419123, -120.850328 -->
+  [Source](https://www.hilmar.com/visitor-center/) · [Pin location](https://fotospot.com/attractions/california/hilmar-cheese-company-visitor-center)
 ## Sweets & Soda Fountains
 - [Dewar's Candy Shop](https://maps.apple.com/?q=1120+Eye+St+Bakersfield+CA+93304) *(Bakersfield — since 1909/here 1930; old-fashioned candy + ice cream parlor, famous taffy chews)*
 - [Woolworth Diner](https://maps.apple.com/?q=1400+19th+St+Bakersfield+CA+93301) *(Bakersfield — original Woolworth lunch counter still serving in the Five & Dime antique mall)*
 - [Superior Dairy](https://maps.apple.com/?q=325+N+Douty+St+Hanford+CA+93230) *(Hanford — 1929 ice-cream parlor & soda fountain on the courthouse square; temporarily closed for a heritage remodel)*
+- [A&W Root Beer — Lodi](https://maps.apple.com/?q=216+E+Lodi+Ave%2C+Lodi%2C+CA) *(Lodi — drink root beer from a frosted mug surrounded by A&W memorabilia in the chain’s hometown)* <!-- pin: 38.130442, -121.268936 -->
+  [Source](https://visitlodi.com/directory/a-w-rootbeer/) · [Pin location](https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=216%20E%20Lodi%20Ave%2C%20Lodi%2C%20CA&benchmark=Public_AR_Current&format=json)
 ## Shops
 - [Bravo Farms](https://maps.apple.com/?q=Bravo+Farms+Traver+CA+93673) *(Traver — kitschy roadside stop: antiques, Coca-Cola memorabilia, smokehouse, petting zoo)*
 - [Visalia Vintage & Antiques](https://maps.apple.com/?q=Visalia+Vintage+and+Antiques+Visalia+CA+93291) *(Visalia — big downtown antique mall)*
+- [Simonian Farms](https://maps.apple.com/?q=2629+S+Clovis+Ave%2C+Fresno%2C+CA) *(Fresno — dried fruit, antique pedal cars and balloon-tire bicycles share space at a family farm dating to 1901)* <!-- pin: 36.706667, -119.699528 -->
+  [Source](https://simonianfarms.com/) · [Pin location](https://en.wikipedia.org/wiki/Simonian_Farms)
 ## Bars & Lounges
 - [1850 Restaurant & Brewing](https://maps.apple.com/?q=5114+Hwy+140+Mariposa+CA+95338) *(Mariposa — wood-lined brewpub with vintage decor in historic downtown)*
 - [Iron Door Saloon](https://maps.apple.com/?q=18761+Main+St+Groveland+CA+95321) *(Groveland — 1852, California's oldest continuously operating saloon, dollar-bill ceiling)*
+## Parks & Playgrounds
+- [Pixie Woods](https://maps.apple.com/?q=3121+Monte+Diablo+Ave%2C+Stockton%2C+CA) *(Stockton — rainbow gates open onto a vintage carousel and pirate ship at this seasonal children’s park, founded in 1954)* <!-- pin: 37.955859, -121.342436 -->
+  [Source](https://www.visitstockton.org/directory/pixie-woods-childrens-park/) · [Pin location](https://www.visitstockton.org/directory/pixie-woods-childrens-park/)

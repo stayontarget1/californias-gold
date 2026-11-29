@@ -101,6 +101,8 @@
 - [Poo-Bah Record Shop](https://maps.apple.com/?q=2636+E+Colorado+Blvd+Pasadena+CA) *(Pasadena — vinyl since 1971)*
 - [Rose Bowl Flea Market](https://maps.apple.com/?q=1001+Rose+Bowl+Dr+Pasadena+CA) *(Pasadena — 2nd-Sunday vintage hunt)*
 - [Vroman's Bookstore](https://maps.apple.com/?q=695+E+Colorado+Blvd+Pasadena+CA) *(Pasadena)*
+- [Folk Music Center & Museum](https://maps.apple.com/?q=220+Yale+Avenue%2C+Claremont%2C+CA) *(Claremont — a family-run instrument shop since 1958, with a museum collection that began with two 1880s instruments found secondhand)* <!-- pin: 34.09603, -117.717589 -->
+  [Source](https://www.folkmusiccenter.com/history) · [Pin location](https://www.openstreetmap.org/way/470366577)
 ## Sweets & Soda Fountains
 - [Berolina Bakery](https://maps.apple.com/?q=3421+Ocean+View+Blvd+Glendale+CA) *(Glendale — German-European bakery since the 1960s)*
 - [The Donut Hole](https://maps.apple.com/?q=15300+Amar+Rd+La+Puente+CA) *(La Puente — drive-through giant donuts)*

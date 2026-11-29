@@ -15,7 +15,8 @@ OUT_PATH = os.path.join(HERE, "places.json")
 
 ENTRY_RE = re.compile(
     r'^- \[(?P<name>.+?)\]\((?P<url>https://maps\.apple\.com/\?q=[^)]+)\)\s*'
-    r'(?:\*\((?P<desc>.*)\)\*)?\s*$'
+    r'(?:\*\((?P<desc>.*)\)\*)?'
+    r'(?:\s+<!-- pin: (?P<lat>-?\d+(?:\.\d+)?), (?P<lng>-?\d+(?:\.\d+)?) -->)?\s*$'
 )
 
 # Rough CA bounding box to sanity-check / bias results.
@@ -52,14 +53,20 @@ def parse_catalog():
                     if key in seen:
                         continue
                     seen.add(key)
-                    places.append({
+                    place = {
                         "name": name,
                         "region": region,
                         "category": category,
                         "desc": desc,
                         "query": q,
                         "url": url,
-                    })
+                    }
+                    if m.group("lat") is not None:
+                        place["lat"] = float(m.group("lat"))
+                        place["lng"] = float(m.group("lng"))
+                        if not in_ca(place["lat"], place["lng"]):
+                            raise ValueError(f"Pin outside California bounds for {name} in {path}")
+                    places.append(place)
     return places
 
 
@@ -120,7 +127,9 @@ def main():
     fails = []
     for i, p in enumerate(places):
         q = p["query"]
-        if q in cache and cache[q]:
+        if "lat" in p:
+            latlon = (p["lat"], p["lng"])
+        elif q in cache and cache[q]:
             latlon = cache[q]
         else:
             addr = urllib.parse.unquote_plus(q)

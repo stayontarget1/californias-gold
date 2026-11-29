@@ -53,6 +53,8 @@
 - [Rosa Maria's Mexican Restaurant](https://maps.apple.com/?q=1154+Brookside+Ave+Redlands+CA+92373) *(Redlands — 1975 flagship family Mexican)*
 - [Spaggi's](https://maps.apple.com/?q=1651+W+Foothill+Blvd+Upland+CA+91786) *(Upland — the IE's flagship Italian fine-dining destination)*
 - [The Sycamore Inn Prime Steakhouse](https://maps.apple.com/?q=8318+Foothill+Blvd+Rancho+Cucamonga+CA+91730) *(Rancho Cucamonga — 1848 stagecoach-stop site; Route 66 supper club)*
+- [Tio’s Tacos](https://maps.apple.com/?q=3948+Mission+Inn+Avenue%2C+Riverside%2C+CA) *(Riverside — Martín Sánchez turned his taco shop’s grounds into a sculpture garden, complete with a chapel made of beer bottles)* <!-- pin: 33.984238, -117.377025 -->
+  [Source](https://www.spacesarchives.org/explore/search-the-online-collection/martin-sanchez-tios-tacos/) · [Pin location](https://www.openstreetmap.org/node/2177952873)
 ## Shops
 - [Klatch Coffee Roastery & Shop](https://maps.apple.com/?q=8916+Foothill+Blvd+Rancho+Cucamonga+CA+91730) *(Rancho Cucamonga — 1993 IE-born specialty coffee on Route 66)*
 - [Lake Arrowhead Village Shops](https://maps.apple.com/?q=28200+CA-189+Lake+Arrowhead+CA+92352) *(Lake Arrowhead — alpine village retail)*
