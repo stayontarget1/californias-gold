@@ -2,7 +2,7 @@
    - App shell + place data are precached so the UI and all dots work offline.
    - Map tiles are runtime-cached as you view them (cache-first, capped), so any
      area you've already panned over also works offline. */
-const CACHE = 'cg-v8';
+const CACHE = 'cg-v9';
 const TILE_CACHE = 'cg-tiles-v1';
 const TILE_MAX = 1200; // ~ how many map tiles to keep offline
 const SHELL = [
@@ -14,7 +14,9 @@ const SHELL = [
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // A new offline catalog must not inherit still-fresh HTTP cache entries from the previous release.
+  const requests = SHELL.map((path) => new Request(path, {cache: 'reload'}));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(requests)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
