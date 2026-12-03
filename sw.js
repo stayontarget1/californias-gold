@@ -4,12 +4,12 @@
      (cache-first, capped), so areas you've already looked at work offline too.
    - Map style files are network-first, so the map picks up OpenFreeMap's
      weekly tile updates but still opens offline from the last copy. */
-const CACHE = 'cx-v20';
+const CACHE = 'cx-v21';
 const TILE_CACHE = 'cx-tiles-v1';
 const TILE_MAX = 4000;
 const SHELL = [
   './', './index.html', './app.css', './app.js',
-  './vendor/maplibre-gl.js', './vendor/maplibre-gl.css',
+  './vendor/maplibre-gl.js', './vendor/maplibre-gl.css', './vendor/fonts/inter-var.woff2',
   './places.json', './national.json',
   './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-180.png', './favicon.ico'

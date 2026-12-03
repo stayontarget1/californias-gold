@@ -21,9 +21,10 @@ Built from a personal Notion catalog organized by region. Live at
 - `national.py` — builds `national.json` (every US National Park and Monument).
 - `index.html` + `app.css` + `app.js` — the app. MapLibre GL (vendored in
   `vendor/`, no CDN) draws vector maps from OpenFreeMap (free, no API key).
-  Search, category chips, a draggable place sheet, saved places and a
-  "visited" Dex all live on the page; saved/visited are stored on the device
-  (Export/Import in "Your CALIDEX" makes a backup). No analytics, no trackers.
+  Plain-English search ("coffee in the South Bay", "bars near me"), category
+  chips, a draggable place sheet and saved places all live on the page. Saved
+  places are stored on the device (Export/Import in the ⋯ menu makes a backup).
+  Type is Inter (vendored in `vendor/fonts`). No analytics, no trackers.
 - `sw.js` — offline support. **Bump `CACHE` in `sw.js` whenever you change the
   app or the data**, or phones keep the old copy.
 

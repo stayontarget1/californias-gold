@@ -6,8 +6,8 @@
 <title>CALIDEX</title>
 <meta name="description" content="CALIDEX — a field guide to the best of California: vintage Americana, neon, diners, landmarks, parks, and every US National Park and Monument.">
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0d1015" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f3f2ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#191919" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f5f4" media="(prefers-color-scheme: light)">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="icons/icon-32.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -24,27 +24,30 @@
     document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
   })();
 </script>
+<link rel="preload" href="vendor/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
 <div id="map" aria-label="Map"></div>
 
-<div id="boot"><img src="icons/icon-192.png" alt=""><div class="word">CALI<b>DEX</b></div></div>
+<div id="boot"><img src="icons/icon-192.png" alt=""><div class="word">CALIDEX</div></div>
 
 <header id="top">
-  <div class="search glass">
-    <img class="mark" src="icons/icon-192.png" alt="CALIDEX">
-    <input id="q" type="search" placeholder="Search places" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Search places">
-    <button id="qClear" class="iconbtn" hidden aria-label="Clear search"></button>
-    <button id="dexBtn" class="dexbtn" aria-label="Your CALIDEX"></button>
+  <div class="bar">
+    <div id="search" class="search glass">
+      <button id="qOpen" class="qicon" aria-label="Search"></button>
+      <input id="q" type="search" placeholder="Try “coffee in the South Bay”" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Search places">
+      <button id="qClear" class="qclear" hidden aria-label="Clear search"></button>
+    </div>
+    <nav id="chips" class="chips" aria-label="Categories"></nav>
+    <button id="qCancel" class="cancel">Cancel</button>
   </div>
-  <nav id="chips" class="chips" aria-label="Categories"></nav>
 </header>
 
-<div id="fabs">
-  <button id="surpriseBtn" class="fab glass" aria-label="Surprise me"></button>
-  <button id="locBtn" class="fab glass" aria-label="Show my location"></button>
+<div id="fabs" class="glass">
+  <button id="surpriseBtn" class="fab" aria-label="Surprise me"></button>
+  <button id="locBtn" class="fab" aria-label="Show my location"></button>
 </div>
 
 <section id="sheet" aria-label="Places">
