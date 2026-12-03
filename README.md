@@ -18,8 +18,16 @@ Built from a personal Notion catalog organized by region. Live at
 - `geocode.py` — parses the catalog and geocodes every place to lat/lng using
   the US Census geocoder (street addresses) with an OpenStreetMap Nominatim
   fallback (named spots like trailheads and ghost towns). Writes `places.json`.
-- `index.html` — a single static page. Leaflet (vendored locally, no CDN) draws
-  the dots on a dark CARTO basemap. No analytics, no trackers.
+- `national.py` — builds `national.json` (every US National Park and Monument).
+- `index.html` + `app.css` + `app.js` — the app. MapLibre GL (vendored in
+  `vendor/`, no CDN) draws vector maps from OpenFreeMap (free, no API key).
+  Search, category chips, a draggable place sheet, saved places and a
+  "visited" Dex all live on the page; saved/visited are stored on the device
+  (Export/Import in "Your CALIDEX" makes a backup). No analytics, no trackers.
+- `sw.js` — offline support. **Bump `CACHE` in `sw.js` whenever you change the
+  app or the data**, or phones keep the old copy.
+
+Links like `…/californias-gold/#p=<place-id>` open straight to a place.
 
 To rebuild the data after editing the catalog:
 
@@ -27,7 +35,10 @@ To rebuild the data after editing the catalog:
 python3 geocode.py   # regenerates places.json
 ```
 
+To preview locally: `python3 -m http.server 8765` and open http://localhost:8765
+(the offline cache is skipped on localhost).
+
 ## Credits
 
-Map tiles &copy; OpenStreetMap contributors &copy; CARTO. Geocoding by the US
+Map data &copy; OpenStreetMap contributors; tiles by OpenFreeMap / OpenMapTiles; MapLibre GL JS (BSD-3). Geocoding by the US
 Census Bureau and OpenStreetMap Nominatim.

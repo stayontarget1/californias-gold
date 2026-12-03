@@ -1,16 +1,31 @@
 {
   "name": "CALIDEX",
   "short_name": "CALIDEX",
-  "description": "An interactive map of vintage Americana across California, plus every US National Monument and National Park.",
+  "description": "A field guide to the best of California \u2014 vintage Americana, neon, diners, landmarks and parks \u2014 plus every US National Park and Monument.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#0c0e11",
-  "theme_color": "#0c0e11",
+  "orientation": "portrait",
+  "background_color": "#0d1015",
+  "theme_color": "#0d1015",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
