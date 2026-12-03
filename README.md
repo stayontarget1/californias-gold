@@ -31,7 +31,9 @@ Built from a personal Notion catalog organized by region. Live at
   description. Drives the area names on the map, the Getting around guide (the
   compass button), area pages, and searches like "coffee near LAX".
 - `sw.js` — offline support. **Bump `CACHE` in `sw.js` whenever you change the
-  app or the data**, or phones keep the old copy.
+  app or the data**, or phones keep the old copy. The map engine, font and icons
+  sit in a separate `VENDOR_CACHE` that survives releases, so updates stay small;
+  bump `VENDOR_CACHE` only when one of those files changes (e.g. a MapLibre upgrade).
 
 Links like `…/californias-gold/#p=<place-id>` open straight to a place, and
 `#a=<area-id>` (e.g. `#a=southbay`, `#a=lax`) to an area page.
